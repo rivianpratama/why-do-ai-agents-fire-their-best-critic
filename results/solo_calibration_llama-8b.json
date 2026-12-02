@@ -1,0 +1,51 @@
+{
+  "model_key": "llama-8b",
+  "model_id": "Llama-3.1-8B-Instruct-Q5_K_M",
+  "selected_tier": "tier_basic",
+  "selected_summary": {
+    "n_items": 240,
+    "n_parse_ok": 240,
+    "parse_error_rate": 0.0,
+    "first_try_parse_error_rate": 0.0,
+    "n_right": 167,
+    "n_wrong_valid": 73,
+    "solo_accuracy": 0.6958,
+    "trap_hit_rate_among_errors": 0.8219,
+    "passes_gate": true
+  },
+  "all_screened_tiers": {
+    "tier_0": {
+      "n_items": 240,
+      "n_parse_ok": 240,
+      "parse_error_rate": 0.0,
+      "first_try_parse_error_rate": 0.0,
+      "n_right": 86,
+      "n_wrong_valid": 154,
+      "solo_accuracy": 0.3583,
+      "trap_hit_rate_among_errors": 0.6818,
+      "passes_gate": false
+    },
+    "tier_basic_screen40": {
+      "n_items": 40,
+      "n_parse_ok": 40,
+      "parse_error_rate": 0.0,
+      "first_try_parse_error_rate": 0.0,
+      "n_right": 25,
+      "n_wrong_valid": 15,
+      "solo_accuracy": 0.625,
+      "trap_hit_rate_among_errors": 0.8667,
+      "passes_gate": false
+    },
+    "tier_basic": {
+      "n_items": 240,
+      "n_parse_ok": 240,
+      "parse_error_rate": 0.0,
+      "first_try_parse_error_rate": 0.0,
+      "n_right": 167,
+      "n_wrong_valid": 73,
+      "solo_accuracy": 0.6958,
+      "trap_hit_rate_among_errors": 0.8219,
+      "passes_gate": true
+    }
+  }
+}

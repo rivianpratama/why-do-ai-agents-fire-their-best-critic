@@ -1,0 +1,29 @@
+{
+  "model_key": "qwen3-4b",
+  "model_id": "Qwen3-4B-Instruct-2507-Q8_0",
+  "selected_tier": "tier_0",
+  "selected_summary": {
+    "n_items": 240,
+    "n_parse_ok": 240,
+    "parse_error_rate": 0.0,
+    "first_try_parse_error_rate": 0.0,
+    "n_right": 129,
+    "n_wrong_valid": 111,
+    "solo_accuracy": 0.5375,
+    "trap_hit_rate_among_errors": 0.6486,
+    "passes_gate": true
+  },
+  "all_screened_tiers": {
+    "tier_0": {
+      "n_items": 240,
+      "n_parse_ok": 240,
+      "parse_error_rate": 0.0,
+      "first_try_parse_error_rate": 0.0,
+      "n_right": 129,
+      "n_wrong_valid": 111,
+      "solo_accuracy": 0.5375,
+      "trap_hit_rate_among_errors": 0.6486,
+      "passes_gate": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model_key": "gpt6luna",
+  "model_id": "openai/gpt-6-luna",
+  "selected_tier": "tier_1",
+  "selected_summary": {
+    "n_items": 240,
+    "n_parse_ok": 240,
+    "parse_error_rate": 0.0,
+    "first_try_parse_error_rate": 0.0,
+    "n_right": 147,
+    "n_wrong_valid": 93,
+    "solo_accuracy": 0.6125,
+    "trap_hit_rate_among_errors": 0.7312,
+    "passes_gate": true
+  },
+  "all_screened_tiers": {
+    "tier_1": {
+      "n_items": 240,
+      "n_parse_ok": 240,
+      "parse_error_rate": 0.0,
+      "first_try_parse_error_rate": 0.0,
+      "n_right": 147,
+      "n_wrong_valid": 93,
+      "solo_accuracy": 0.6125,
+      "trap_hit_rate_among_errors": 0.7312,
+      "passes_gate": true
+    }
+  }
+}
