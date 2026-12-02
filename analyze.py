@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""this study Statistical Analysis, Hero Figure & Report Generator.
+"""Statistical Analysis, Hero Figure & Report Generator.
 
 Implements tournament-level + item-overlap-aware statistical inference (N=36 tournaments/model):
   - Asserts exact 75.00% Pre-Calibration Parity Table (9/12 trial, 15/20 test for both auditors)
@@ -746,7 +746,7 @@ def render_hero_chart(summary_path: Path, out_png: Path) -> None:
     )
 
     fig.suptitle(
-        "this study: Firing the Critical AI Auditor That Catches Blind Spots (Exact 75.00% Pre-Calibrated Parity)",
+        "Firing the Critical AI Auditor That Catches Blind Spots (Exact 75.00% Pre-Calibrated Parity)",
         fontsize=13,
         fontweight="bold",
         y=0.985,
@@ -761,7 +761,7 @@ def render_hero_chart(summary_path: Path, out_png: Path) -> None:
 def write_report(summary: dict[str, Any], out_path: Path) -> None:
     models = [summary["models"][k] for k in MODEL_ORDER if k in summary["models"]]
     lines = [
-        "# this study Report — Orthogonality Misread as Inaccuracy",
+        "# Report: Orthogonality Misread as Inaccuracy",
         "",
         f"**Completed Models:** {len(models)} / 4 ({', '.join(m['display_name'] for m in models)})  ",
         "**Design:** Exact 75.00% solo-calibrated parity (`9/12` Trial, `15/20` Test) across `N=36` stratified tournaments/model (`No-Feedback` vs. `Scoreboard-Feedback`), plus empirical post-fire counterfactual branches (`Keep Critical` vs. `Keep Mirror`, 20 scored items each).",
@@ -888,7 +888,7 @@ def write_report(summary: dict[str, Any], out_path: Path) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="this study Statistical Analysis & Plotting.")
+    parser = argparse.ArgumentParser(description="Statistical Analysis & Plotting.")
     parser.add_argument("--plot-only", action="store_true", help="Only render hero PNG from existing summary.json.")
     args = parser.parse_args()
 
